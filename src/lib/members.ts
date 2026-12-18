@@ -35,6 +35,7 @@ export const members: Member[] = [
 	{ id: 'phorcys', name: 'Phorcys', url: 'https://github.com/phorcys420' },
 	{ id: 'adryd', name: 'adryd', url: 'https://adryd.com' },
 	{ id: 'espi', name: 'espi', url: 'https://espi.me' },
+	{ id: 'alula', name: 'Alula', url: 'https://alula.me' },
 ];
 
 export const navigatableMembers = members.filter(
